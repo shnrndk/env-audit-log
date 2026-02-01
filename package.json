@@ -1,0 +1,29 @@
+{
+  "name": "env-audit-log",
+  "version": "1.0.0",
+  "description": "Silent CCTV camera for process.env access",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "ts-node test/demo.ts"
+  },
+  "keywords": [
+    "env",
+    "security",
+    "audit",
+    "log",
+    "proxy"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0"
+  }
+}
